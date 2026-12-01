@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://www.flippercloud.io/expressions/Time.schema.json",
   "title": "Time",
-  "description": "A time in ISO8601 format",
+  "description": "A time in ISO8601 format. A time without an offset is UTC.",
   "category": "Value",
   "type": "array",
   "items": {
