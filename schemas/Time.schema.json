@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://www.flippercloud.io/expressions/Time.schema.json",
   "title": "Time",
-  "description": "An ISO8601 time, read as UTC when it has no offset. Wherever a date alone or a number reaches Time, a date is midnight UTC and a number is Unix seconds.",
+  "description": "An ISO8601 time, read as UTC when it has no offset. Wherever a date alone or a number reaches Time, a date is midnight UTC and a number is Unix seconds. A value it can't read, like an unknown zone, an offset of a day or more, or a missing property, fails every comparison, Equal and NotEqual included.",
   "category": "Value",
   "type": "array",
   "items": {
